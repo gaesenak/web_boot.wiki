@@ -35,3 +35,18 @@ CREATE TABLE `common` (
   `updated_user_id` int(11) NOT NULL COMMENT '수정자ID',
   PRIMARY KEY (`id_cd`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='공통코드테이블'
+
+-- -----------------------------------------------------
+-- table `gaesenak`.`board`
+-- -----------------------------------------------------
+CREATE TABLE `board` (
+  `id_board` int(11) NOT NULL AUTO_INCREMENT COMMENT 'ID',
+  `board_type` varchar(5) NOT NULL COMMENT '게시판 타입(AA001)',
+  `title` varchar(255) NOT NULL COMMENT '제목',
+  `content` text NOT NULL COMMENT '내용',
+  `created` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '작성일시',
+  `created_user_id` int(11) NOT NULL COMMENT '작성자ID',
+  `updated` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '수정일시',
+  `updated_user_id` int(11) NOT NULL COMMENT '수정자ID',
+  PRIMARY KEY (`id_board`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='게시판'
