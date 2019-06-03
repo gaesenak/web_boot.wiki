@@ -29,12 +29,13 @@ CREATE TABLE `common` (
   `sub3` varchar(255) DEFAULT NULL COMMENT '확장속성3',
   `sub4` varchar(255) DEFAULT NULL COMMENT '확장속성4',
   `sub5` varchar(255) DEFAULT NULL COMMENT '확장속성5',
+  `del_yn` enum('Y','N') NOT NULL DEFAULT 'N' COMMENT '삭제여부',
   `created` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '생성일시',
   `created_user_id` int(11) NOT NULL COMMENT '생성자ID',
   `updated` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '수정일시',
   `updated_user_id` int(11) NOT NULL COMMENT '수정자ID',
   PRIMARY KEY (`id_cd`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='공통코드테이블'
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8 COMMENT='공통코드테이블'
 
 -- -----------------------------------------------------
 -- table `gaesenak`.`board`
